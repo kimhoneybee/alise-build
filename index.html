@@ -167,6 +167,8 @@ footer .wrap>div{border-top:1px solid #2c2c30;padding-top:26px;display:grid;gap:
 }
 @media(max-width:480px){.steps{grid-template-columns:1fr}.steps li::before{margin-bottom:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.ways .lnk{display:flex;width:fit-content}.ways .lnk+.lnk{margin-left:0;margin-top:-6px}@media(min-width:1000px){.ways ul{grid-template-columns:repeat(4,1fr)}.ways li{padding-inline:clamp(16px,2vw,28px)}}
+.start{display:flex;flex-wrap:wrap;justify-content:center;gap:0 28px;margin-top:10px}.zip{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;margin:clamp(24px,3vw,40px) 0 0;font-size:19px;color:#d2d2d7}
 </style>
 </head>
 <body>
@@ -187,6 +189,7 @@ footer .wrap>div{border-top:1px solid #2c2c30;padding-top:26px;display:grid;gap:
 </section>
 
 <section class="ways" aria-label="Where would you like to start?"><div class="wrap"><ul>
+ <li><h2>Not sure where to start?</h2><p>Answer a few short questions about your room.</p><a class="lnk" href="start/">Find my window</a></li>
  <li><h2>Design your own</h2><p>Choose how it opens, the color, glass and handle.</p><a class="lnk" href="build/">Build yours</a><a class="lnk" href="#windows">See all types</a></li>
  <li><h2>Have a photo or sizes</h2><p>Send what you have. The estimate is free.</p><a class="lnk" href="https://tally.so/r/445lxY">Get an estimate</a><a class="lnk" href="measure/">How to measure</a></li>
  <li><h2>Architect or builder</h2><p>Test reports, specification help and repeat-project pricing.</p><a class="lnk" href="#professionals">Go to trade resources</a></li>
@@ -195,7 +198,7 @@ footer .wrap>div{border-top:1px solid #2c2c30;padding-top:26px;display:grid;gap:
 <section class="sec intro"><div class="wrap">
  <h2>Quiet. Warm. Architectural.</h2>
  <p class="lead">Slim black aluminum lines, three panes of glass, and a thermal break through the middle of the frame. ALISÉ matches the system to your project and works with qualified local professionals who install it.</p>
-  <a class="lnk" href="guide/">New to windows? Read the guide</a>
+  <p class="start"><a class="lnk" href="guide/">New to windows? Read the guide</a><a class="lnk" href="codes/">Check the code where you live</a></p>
 </div></section>
 
 <section class="sec own" id="custom"><div class="wrap g">
@@ -264,6 +267,7 @@ footer .wrap>div{border-top:1px solid #2c2c30;padding-top:26px;display:grid;gap:
   <div class="xl"><b>0.18–0.20</b><span>NFRC-certified U-factor for the ALISÉ fixed window with triple glazing</span></div>
   <div><div class="md"><b>STC 44</b><span>Airborne sound rating for a tested fixed-window configuration.*</span></div><div class="md"><b>OITC 37</b><span>Outdoor noise, such as traffic, for the same configuration.*</span></div></div>
  </div>
+ <p class="zip">The limit depends on where you live. <a class="lnk" href="codes/">Check your ZIP code</a></p>
  <p class="note">NFRC certification covers thermal ratings only, for the options in each certification. *Sound ratings and materials refer to specific laboratory-tested specimens, not all products. Other products and glazing packages need their own data. **Factory catalog series data. Confirm the exact quoted profile before contract.</p>
 </div></section>
 
