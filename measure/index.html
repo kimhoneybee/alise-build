@@ -18,7 +18,7 @@ a{color:inherit}h1,h2{font-weight:600;letter-spacing:-.022em;line-height:1.07;te
 .notes{padding-block:clamp(48px,7vw,88px);display:grid;grid-template-columns:1fr 1fr;gap:24px clamp(24px,6vw,88px)}.notes p{color:var(--mute)}.notes strong{display:block;color:var(--ink);font-weight:600;font-size:20px;margin-bottom:6px}
 footer{background:#000;color:#96969d;font-size:13px;padding:28px 0 40px}
 @media(max-width:760px){.st,.notes{grid-template-columns:minmax(0,1fr)}.st svg{order:-1}.row{grid-template-columns:1fr 1fr 1fr}.row label:first-child{grid-column:1/3}.row .x{grid-column:3;grid-row:1;justify-self:end}}
-</style></head><body>
+</style><script defer src="/stats.js"></script></head><body>
 <header class="nav"><div class="wrap"><a class="logo" href="../">ALISÉ</a><a class="go" href="https://tally.so/r/445lxY">Get a free estimate</a></div></header>
 <main>
 <div class="wrap top"><h1>Measure your window in about three minutes.</h1><p class="lead">You need a tape measure and your phone. Rough numbers are fine for an estimate. Your installer takes the final measurements before anything is made.</p></div>
@@ -39,7 +39,7 @@ footer{background:#000;color:#96969d;font-size:13px;padding:28px 0 40px}
 <div id="out" hidden></div><p id="msg" role="status"></p>
 <div class="act"><button class="btn" id="copy" type="button" disabled>Copy my list</button><a class="lnk" href="https://tally.so/r/445lxY">Open the estimate form</a></div></div></section>
 <div class="wrap notes"><p><strong>Stay safe</strong>Measure from inside, with both feet on the floor. Do not lean out of an open window or climb a ladder for this. If a window is out of reach, send a photo and your best guess.</p><p><strong>Homes built before 1978</strong>Old paint may contain lead. Do not scrape or sand the frame to get a better measurement.</p></div>
-</main><footer><div class="wrap">ALISÉ Build. These measurements are for a preliminary estimate only and are not used for production.</div></footer>
+</main><footer><div class="wrap">ALISÉ Build. These measurements are for a preliminary estimate only and are not used for production. This site counts visits without cookies.</div></footer>
 <script>
 const R=document.getElementById('rows'),O=document.getElementById('out'),C=document.getElementById('copy'),M=document.getElementById('msg');
 function add(f){const d=document.createElement('div');d.className='row';d.innerHTML='<label>Room<input class="r" placeholder="Living room"></label><label>Width, in<input class="w" placeholder="36 1/2"></label><label>Height, in<input class="h" placeholder="60"></label><label>How many<input class="q" inputmode="numeric" value="1"></label><button class="x" type="button" aria-label="Remove this window">×</button>';R.append(d);if(f)d.querySelector('input').focus();show()}
